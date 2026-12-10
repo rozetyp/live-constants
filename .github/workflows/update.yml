@@ -1,0 +1,51 @@
+name: update facts
+
+on:
+  schedule:
+    - cron: "17 6 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [spec.json]
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - name: Declare any new facts in spec.json
+        if: github.event_name == 'push'
+        env:
+          GROUNDER_API_KEY: ${{ secrets.GROUNDER_API_KEY }}
+        run: python scripts/declare.py && sleep 90
+      - name: Rebuild facts.json, README table and CHANGELOG
+        env:
+          GROUNDER_API_KEY: ${{ secrets.GROUNDER_API_KEY }}
+        run: python scripts/build.py
+      - name: Commit if anything changed
+        run: |
+          git config user.name "live-constants"
+          git config user.email "live-constants@users.noreply.github.com"
+          git add facts.json README.md CHANGELOG.md
+          git diff --cached --quiet || git commit -m "facts: $(date -u +%F)" && git push
+      - name: Open a review issue for every change
+        if: hashFiles('changes.md') != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh issue create --title "Review: values changed on $(date -u +%F)" --label "value change" --body-file changes.md
+      - name: Open an issue for new facts waiting for a person to verify
+        if: hashFiles('new_facts.md') != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh issue create --title "Verify new facts: $(date -u +%F)" --label "verify new fact" --body-file new_facts.md
+      - name: Health check (fails and emails the owner on a problem)
+        run: python scripts/check.py

@@ -1,0 +1,291 @@
+{
+  "updated": "2026-12-10",
+  "facts": {
+    "us_401k_elective_deferral_limit": {
+      "value": 24500,
+      "unit": "USD",
+      "area": "us-tax-payroll",
+      "question": "The maximum elective deferral an employee can contribute to a 401(k) plan for the current tax year, in US dollars, not counting catch-up contributions.",
+      "source": "https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-401k-and-profit-sharing-plan-contribution-limits",
+      "quote": "The limit on employee elective deferrals (for traditional and safe harbor plans) is: - $24,500 in 2026, subject to cost-of-living adjustments",
+      "checked_at": "2026-12-10",
+      "rechecking": false,
+      "changed_at": "2026-12-10"
+    },
+    "us_ira_contribution_limit": {
+      "value": 7500,
+      "unit": "USD",
+      "area": "us-tax-payroll",
+      "question": "The maximum total contribution to traditional and Roth IRAs for the current tax year for someone under age 50, in US dollars.",
+      "source": "https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-ira-contribution-limits",
+      "quote": "For 2026, the total contributions you make each year to all of your traditional IRAs and Roth IRAs can’t be more than:\n\n- $7,500 ($8,600 if you’re age 50 or older)",
+      "checked_at": "2026-12-10",
+      "rechecking": false,
+      "changed_at": "2026-12-10"
+    },
+    "us_irs_business_mileage_rate": {
+      "value": 0.76,
+      "unit": "USD per mile",
+      "area": "us-tax-payroll",
+      "question": "The IRS standard mileage rate for business use of a car for the current year, in US dollars per mile.",
+      "source": "https://www.irs.gov/tax-professionals/standard-mileage-rates",
+      "quote": "Self-employed and business: 76 cents/mile",
+      "checked_at": "2026-12-10",
+      "rechecking": false,
+      "changed_at": "2026-12-10"
+    },
+    "us_social_security_wage_base": {
+      "value": 184500,
+      "unit": "USD",
+      "area": "us-tax-payroll",
+      "question": "The Social Security contribution and benefit base (maximum taxable earnings) for earnings in the current calendar year, in US dollars.",
+      "source": "https://www.ssa.gov/oact/cola/cbb.html",
+      "quote": "2026 | 184,500",
+      "checked_at": "2026-12-10",
+      "rechecking": false,
+      "changed_at": "2026-12-10"
+    },
+    "us_social_security_cola": {
+      "value": 3.6,
+      "unit": "percent",
+      "area": "us-tax-payroll",
+      "question": "The most recently announced Social Security cost-of-living adjustment (COLA), as a percent. It takes effect with benefits paid the following January.",
+      "source": "https://www.ssa.gov/oact/cola/latestCOLA.html",
+      "quote": "The latest COLA is 3.6 percent for Social Security benefits and SSI payments.",
+      "checked_at": "2026-12-10",
+      "rechecking": false,
+      "changed_at": "2026-12-10"
+    },
+    "us_federal_minimum_wage": {
+      "value": 7.25,
+      "unit": "USD per hour",
+      "area": "us-tax-payroll",
+      "question": "The current US federal minimum wage for covered nonexempt employees, in US dollars per hour.",
+      "source": "https://www.dol.gov/agencies/whd/minimum-wage",
+      "quote": "The federal minimum wage is $7.25 per hour effective July 24, 2009.",
+      "checked_at": "2026-12-10",
+      "rechecking": false,
+      "changed_at": "2026-12-10"
+    },
+    "us_poverty_guideline_one_person": {
+      "value": 15960,
+      "unit": "USD per year",
+      "area": "us-tax-payroll",
+      "question": "The current HHS poverty guideline for a household of one person in the 48 contiguous states and DC, in US dollars per year.",
+      "source": "https://aspe.hhs.gov/topics/poverty-economic-mobility/poverty-guidelines",
+      "quote": "1 | $15,960",
+      "checked_at": "2026-12-10",
+      "rechecking": false,
+      "changed_at": "2026-12-10"
+    },
+    "uk_vat_standard_rate": {
+      "value": 20,
+      "unit": "percent",
+      "area": "uk-eu-tax",
+      "question": "The current UK standard rate of VAT, as a percent.",
+      "source": "https://www.gov.uk/vat-rates",
+      "quote": "The standard VAT rate is 20%",
+      "checked_at": "2026-12-10",
+      "rechecking": false,
+      "changed_at": "2026-12-10"
+    },
+    "uk_national_living_wage": {
+      "value": 12.71,
+      "unit": "GBP per hour",
+      "area": "uk-eu-tax",
+      "question": "The current UK National Living Wage hourly rate for workers aged 21 and over, in pounds per hour.",
+      "source": "https://www.gov.uk/national-minimum-wage-rates",
+      "quote": "April 2026 | £12.71",
+      "checked_at": "2026-12-10",
+      "rechecking": false,
+      "changed_at": "2026-12-10"
+    },
+    "uk_income_tax_personal_allowance": {
+      "value": 12570,
+      "unit": "GBP",
+      "area": "uk-eu-tax",
+      "question": "The current UK income tax Personal Allowance for the tax year (the standard tax-free amount), in pounds.",
+      "source": "https://www.gov.uk/income-tax-rates",
+      "quote": "The standard Personal Allowance is £12,570, which is the amount of income you do not have to pay tax on.",
+      "checked_at": "2026-12-10",
+      "rechecking": false,
+      "changed_at": "2026-12-10"
+    },
+    "germany_vat_standard_rate": {
+      "value": 19,
+      "unit": "percent",
+      "area": "uk-eu-tax",
+      "question": "The current standard VAT rate in Germany, as a percent.",
+      "source": "https://europa.eu/youreurope/business/taxation/vat/vat-rules-rates/index_en.htm",
+      "quote": "DE | Germany | 19 | 7 | - | -",
+      "checked_at": "2026-12-10",
+      "rechecking": false,
+      "changed_at": "2026-12-10"
+    },
+    "france_vat_standard_rate": {
+      "value": 20,
+      "unit": "percent",
+      "area": "uk-eu-tax",
+      "question": "The current standard VAT rate in France, as a percent.",
+      "source": "https://europa.eu/youreurope/business/taxation/vat/vat-rules-rates/index_en.htm",
+      "quote": "FR | France | 20 | 5.5 / 10 | 2.1 | -",
+      "checked_at": "2026-12-10",
+      "rechecking": false,
+      "changed_at": "2026-12-10"
+    },
+    "us_fed_funds_target_upper": {
+      "value": 4.25,
+      "unit": "percent",
+      "area": "rates-inflation",
+      "question": "The upper bound of the Federal Reserve's current target range for the federal funds rate, as a percent.",
+      "source": "https://www.federalreserve.gov/monetarypolicy/openmarket.htm",
+      "quote": "| December 10 | 25 | 0 | 4.00-4.25 |",
+      "checked_at": "2026-12-10",
+      "rechecking": false,
+      "changed_at": "2026-12-10"
+    },
+    "ecb_deposit_facility_rate": {
+      "value": 2.5,
+      "unit": "percent",
+      "area": "rates-inflation",
+      "question": "The ECB's current deposit facility rate, as a percent.",
+      "source": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html",
+      "quote": "2026 | 16 Sep. | 2.50",
+      "checked_at": "2026-12-10",
+      "rechecking": false,
+      "changed_at": "2026-12-10"
+    },
+    "uk_bank_rate": {
+      "value": 4,
+      "unit": "percent",
+      "area": "rates-inflation",
+      "question": "The Bank of England's current Bank Rate, as a percent.",
+      "source": "https://www.bankofengland.co.uk/monetary-policy/the-interest-rate-bank-rate",
+      "quote": "Current Bank Rate 4%",
+      "checked_at": "2026-12-10",
+      "rechecking": false,
+      "changed_at": "2026-12-10"
+    },
+    "us_cpi_12_month_change": {
+      "value": 3.7,
+      "unit": "percent",
+      "area": "rates-inflation",
+      "question": "The latest published 12-month percent change in the US Consumer Price Index for All Urban Consumers (CPI-U), all items, not seasonally adjusted, as a percent.",
+      "source": "https://www.bls.gov/cpi/",
+      "quote": "Prices for all items increased 3.7 percent.",
+      "checked_at": "2026-12-10",
+      "rechecking": false,
+      "changed_at": "2026-12-10"
+    },
+    "us_forever_stamp_price": {
+      "value": 0.82,
+      "unit": "USD",
+      "area": "travel-government-fees",
+      "question": "The current retail price of one USPS First-Class Mail Forever stamp, in US dollars.",
+      "source": "https://www.usps.com/business/prices.htm",
+      "quote": "Standard-sized, rectangular envelopes \n\nFrom **$0.82**",
+      "checked_at": "2026-12-10",
+      "rechecking": false,
+      "changed_at": "2026-12-10"
+    },
+    "python_latest_version": {
+      "value": "3.15.3",
+      "unit": null,
+      "area": "software-versions",
+      "question": "The version number of the latest stable Python 3 release on python.org.",
+      "source": "https://www.python.org/downloads/",
+      "quote": "Python 3.15.3 Dec. 8, 2026 Download Release notes",
+      "checked_at": "2026-12-10",
+      "rechecking": false,
+      "changed_at": "2026-12-10"
+    },
+    "nodejs_lts_version": {
+      "value": "v26.15.0",
+      "unit": null,
+      "area": "software-versions",
+      "question": "The version number of the latest Node.js LTS release, for example v24.11.1.",
+      "source": "https://nodejs.org/en",
+      "quote": "v26.15.0 Latest LTS",
+      "checked_at": "2026-12-10",
+      "rechecking": false,
+      "changed_at": "2026-12-10"
+    },
+    "go_latest_version": {
+      "value": "1.27.5",
+      "unit": null,
+      "area": "software-versions",
+      "question": "The version number of the latest stable Go release.",
+      "source": "https://go.dev/dl/",
+      "quote": "Stable versions\n\n### go1.27.5",
+      "checked_at": "2026-12-10",
+      "rechecking": false,
+      "changed_at": "2026-12-10"
+    },
+    "rust_latest_version": {
+      "value": "1.100.1",
+      "unit": null,
+      "area": "software-versions",
+      "question": "The version number of the newest stable Rust release, the first version listed in the stable Rust release notes.",
+      "source": "https://doc.rust-lang.org/stable/releases.html",
+      "quote": "Version 1.100.1 (2026-11-27)",
+      "checked_at": "2026-12-10",
+      "rechecking": false,
+      "changed_at": "2026-12-10"
+    },
+    "postgresql_latest_version": {
+      "value": "19.0",
+      "unit": null,
+      "area": "software-versions",
+      "question": "The version number of the latest PostgreSQL release (the newest major version's latest minor release).",
+      "source": "https://www.postgresql.org/",
+      "quote": "19.0 · 2026-11-19 · Notes",
+      "checked_at": "2026-12-10",
+      "rechecking": false,
+      "changed_at": "2026-12-10"
+    },
+    "kubernetes_latest_version": {
+      "value": "1.37.4",
+      "unit": null,
+      "area": "software-versions",
+      "question": "The full version number, including the patch number, of the latest stable Kubernetes release, for example 1.35.2.",
+      "source": "https://kubernetes.io/releases/",
+      "quote": "1.37\nLatest Release: 1.37.4 (released: 2026-12-08 )",
+      "checked_at": "2026-12-10",
+      "rechecking": false,
+      "changed_at": "2026-12-10"
+    },
+    "ubuntu_latest_lts": {
+      "value": "26.04.1",
+      "unit": null,
+      "area": "software-versions",
+      "question": "The version number of the latest Ubuntu LTS release, for example 24.04.",
+      "source": "https://ubuntu.com/download/server",
+      "quote": "Ubuntu 26.04.1 LTS\n\nThe latest LTS version of Ubuntu Server.",
+      "checked_at": "2026-12-10",
+      "rechecking": false,
+      "changed_at": "2026-12-10"
+    },
+    "anthropic_latest_opus_model_id": {
+      "value": "claude-opus-5-5",
+      "unit": null,
+      "area": "ai-models",
+      "question": "The API model ID of the newest Claude Opus model listed in Anthropic's models overview.",
+      "source": "https://platform.claude.com/docs/en/about-claude/models/overview",
+      "quote": "Claude API ID | claude-fable-5-2 | claude-opus-5-5 | claude-sonnet-5-5 | claude-haiku-5-5 |",
+      "checked_at": "2026-12-10",
+      "rechecking": false,
+      "changed_at": "2026-12-10"
+    },
+    "openai_flagship_model": {
+      "value": "GPT-6.2 Astra",
+      "unit": null,
+      "area": "ai-models",
+      "question": "The name of the model OpenAI recommends as its flagship on its models page.",
+      "source": "https://platform.openai.com/docs/models",
+      "quote": "If you're not sure where to start, use GPT-6.2 Astra, our flagship model for complex reasoning and coding.",
+      "checked_at": "2026-12-10",
+      "rechecking": false,
+      "changed_at": "2026-12-10"
+    }
+  }
+}

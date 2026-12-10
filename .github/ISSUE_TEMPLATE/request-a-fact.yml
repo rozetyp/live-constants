@@ -1,0 +1,44 @@
+name: Request a fact
+description: Ask for a number, date, version or name that changes, kept current from its source.
+title: "Fact: "
+labels: ["fact request"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Name
+      description: Lowercase letters, digits and underscores, like us_401k_elective_deferral_limit.
+      placeholder: canada_federal_minimum_wage
+    validations:
+      required: true
+  - type: textarea
+    id: question
+    attributes:
+      label: Definition
+      description: Exactly what the value is. Name the country or product, the unit and the period.
+      placeholder: The current Canadian federal minimum wage, in Canadian dollars per hour.
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Source page
+      description: The page that states the value. Optional, but it makes the fact faster to add.
+      placeholder: https://www.canada.ca/en/employment-social-development/programs/employment-standards/federal-minimum-wage.html
+  - type: dropdown
+    id: type
+    attributes:
+      label: Type
+      options: [number, string, date, boolean]
+    validations:
+      required: true
+  - type: input
+    id: unit
+    attributes:
+      label: Unit
+      description: For numbers, like USD, percent or CAD per hour.
+  - type: textarea
+    id: why
+    attributes:
+      label: What you'd use it for
+      description: Optional. It helps us decide which facts to add first.

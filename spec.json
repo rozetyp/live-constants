@@ -1,0 +1,213 @@
+{
+  "us-tax-payroll": [
+    {
+      "name": "us_401k_elective_deferral_limit",
+      "type": "number",
+      "unit": "USD",
+      "question": "The maximum elective deferral an employee can contribute to a 401(k) plan for the current tax year, in US dollars, not counting catch-up contributions.",
+      "pin": "https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-401k-and-profit-sharing-plan-contribution-limits",
+      "verified": 24500
+    },
+    {
+      "name": "us_ira_contribution_limit",
+      "type": "number",
+      "unit": "USD",
+      "question": "The maximum total contribution to traditional and Roth IRAs for the current tax year for someone under age 50, in US dollars.",
+      "pin": "https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-ira-contribution-limits",
+      "verified": 7500
+    },
+    {
+      "name": "us_irs_business_mileage_rate",
+      "type": "number",
+      "unit": "USD per mile",
+      "question": "The IRS standard mileage rate for business use of a car for the current year, in US dollars per mile.",
+      "pin": "https://www.irs.gov/tax-professionals/standard-mileage-rates",
+      "verified": 0.76
+    },
+    {
+      "name": "us_social_security_wage_base",
+      "type": "number",
+      "unit": "USD",
+      "question": "The Social Security contribution and benefit base (maximum taxable earnings) for earnings in the current calendar year, in US dollars.",
+      "pin": "https://www.ssa.gov/oact/cola/cbb.html",
+      "verified": 184500
+    },
+    {
+      "name": "us_social_security_cola",
+      "type": "number",
+      "unit": "percent",
+      "question": "The most recently announced Social Security cost-of-living adjustment (COLA), as a percent. It takes effect with benefits paid the following January.",
+      "pin": "https://www.ssa.gov/oact/cola/latestCOLA.html",
+      "verified": 3.6
+    },
+    {
+      "name": "us_federal_minimum_wage",
+      "type": "number",
+      "unit": "USD per hour",
+      "question": "The current US federal minimum wage for covered nonexempt employees, in US dollars per hour.",
+      "pin": "https://www.dol.gov/agencies/whd/minimum-wage",
+      "verified": 7.25
+    },
+    {
+      "name": "us_poverty_guideline_one_person",
+      "type": "number",
+      "unit": "USD per year",
+      "question": "The current HHS poverty guideline for a household of one person in the 48 contiguous states and DC, in US dollars per year.",
+      "pin": "https://aspe.hhs.gov/topics/poverty-economic-mobility/poverty-guidelines",
+      "verified": 15960
+    }
+  ],
+  "uk-eu-tax": [
+    {
+      "name": "uk_vat_standard_rate",
+      "type": "number",
+      "unit": "percent",
+      "question": "The current UK standard rate of VAT, as a percent.",
+      "pin": "https://www.gov.uk/vat-rates",
+      "verified": 20
+    },
+    {
+      "name": "uk_national_living_wage",
+      "type": "number",
+      "unit": "GBP per hour",
+      "question": "The current UK National Living Wage hourly rate for workers aged 21 and over, in pounds per hour.",
+      "pin": "https://www.gov.uk/national-minimum-wage-rates",
+      "verified": 12.71
+    },
+    {
+      "name": "uk_income_tax_personal_allowance",
+      "type": "number",
+      "unit": "GBP",
+      "question": "The current UK income tax Personal Allowance for the tax year (the standard tax-free amount), in pounds.",
+      "pin": "https://www.gov.uk/income-tax-rates",
+      "verified": 12570
+    },
+    {
+      "name": "germany_vat_standard_rate",
+      "type": "number",
+      "unit": "percent",
+      "question": "The current standard VAT rate in Germany, as a percent.",
+      "pin": "https://europa.eu/youreurope/business/taxation/vat/vat-rules-rates/index_en.htm",
+      "verified": 19
+    },
+    {
+      "name": "france_vat_standard_rate",
+      "type": "number",
+      "unit": "percent",
+      "question": "The current standard VAT rate in France, as a percent.",
+      "pin": "https://europa.eu/youreurope/business/taxation/vat/vat-rules-rates/index_en.htm",
+      "verified": 20
+    }
+  ],
+  "rates-inflation": [
+    {
+      "name": "us_fed_funds_target_upper",
+      "type": "number",
+      "unit": "percent",
+      "question": "The upper bound of the Federal Reserve's current target range for the federal funds rate, as a percent.",
+      "pin": "https://www.federalreserve.gov/monetarypolicy/openmarket.htm",
+      "verified": 4.25
+    },
+    {
+      "name": "ecb_deposit_facility_rate",
+      "type": "number",
+      "unit": "percent",
+      "question": "The ECB's current deposit facility rate, as a percent.",
+      "pin": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html",
+      "verified": 2.5
+    },
+    {
+      "name": "uk_bank_rate",
+      "type": "number",
+      "unit": "percent",
+      "question": "The Bank of England's current Bank Rate, as a percent.",
+      "pin": "https://www.bankofengland.co.uk/monetary-policy/the-interest-rate-bank-rate",
+      "verified": 4
+    },
+    {
+      "name": "us_cpi_12_month_change",
+      "type": "number",
+      "unit": "percent",
+      "question": "The latest published 12-month percent change in the US Consumer Price Index for All Urban Consumers (CPI-U), all items, not seasonally adjusted, as a percent.",
+      "pin": "https://www.bls.gov/cpi/",
+      "verified": 3.7
+    }
+  ],
+  "travel-government-fees": [
+    {
+      "name": "us_forever_stamp_price",
+      "type": "number",
+      "unit": "USD",
+      "question": "The current retail price of one USPS First-Class Mail Forever stamp, in US dollars.",
+      "pin": "https://www.usps.com/business/prices.htm",
+      "verified": 0.82
+    }
+  ],
+  "software-versions": [
+    {
+      "name": "python_latest_version",
+      "type": "string",
+      "question": "The version number of the latest stable Python 3 release on python.org.",
+      "pin": "https://www.python.org/downloads/",
+      "verified": "3.15.3"
+    },
+    {
+      "name": "nodejs_lts_version",
+      "type": "string",
+      "question": "The version number of the latest Node.js LTS release, for example v24.11.1.",
+      "pin": "https://nodejs.org/en",
+      "verified": "v26.15.0"
+    },
+    {
+      "name": "go_latest_version",
+      "type": "string",
+      "question": "The version number of the latest stable Go release.",
+      "pin": "https://go.dev/dl/",
+      "verified": "1.27.5"
+    },
+    {
+      "name": "rust_latest_version",
+      "type": "string",
+      "question": "The version number of the newest stable Rust release, the first version listed in the stable Rust release notes.",
+      "pin": "https://doc.rust-lang.org/stable/releases.html",
+      "verified": "1.100.1"
+    },
+    {
+      "name": "postgresql_latest_version",
+      "type": "string",
+      "question": "The version number of the latest PostgreSQL release (the newest major version's latest minor release).",
+      "pin": "https://www.postgresql.org/",
+      "verified": "19.0"
+    },
+    {
+      "name": "kubernetes_latest_version",
+      "type": "string",
+      "question": "The full version number, including the patch number, of the latest stable Kubernetes release, for example 1.35.2.",
+      "pin": "https://kubernetes.io/releases/",
+      "verified": "1.37.4"
+    },
+    {
+      "name": "ubuntu_latest_lts",
+      "type": "string",
+      "question": "The version number of the latest Ubuntu LTS release, for example 24.04.",
+      "pin": "https://ubuntu.com/download/server",
+      "verified": "26.04.1"
+    }
+  ],
+  "ai-models": [
+    {
+      "name": "anthropic_latest_opus_model_id",
+      "type": "string",
+      "question": "The API model ID of the newest Claude Opus model listed in Anthropic's models overview.",
+      "pin": "https://platform.claude.com/docs/en/about-claude/models/overview",
+      "verified": "claude-opus-5-5"
+    },
+    {
+      "name": "openai_flagship_model",
+      "type": "string",
+      "question": "The name of the model OpenAI recommends as its flagship on its models page.",
+      "pin": "https://platform.openai.com/docs/models",
+      "verified": "GPT-6.2 Astra"
+    }
+  ]
+}
