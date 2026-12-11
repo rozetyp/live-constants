@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "facts": {
     "us_401k_elective_deferral_limit": {
       "value": 24500,
@@ -216,7 +216,7 @@
       "area": "software-versions",
       "question": "The version number of the latest stable Go release.",
       "source": "https://go.dev/dl/",
-      "quote": "Stable versions\n\n### go1.27.5",
+      "quote": "Stable versions\ngo1.27.5",
       "checked_at": "2026-12-10",
       "rechecking": false,
       "changed_at": "2026-12-10"

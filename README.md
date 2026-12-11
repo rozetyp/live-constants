@@ -96,7 +96,7 @@ Every value links to its source. `Changed` is the date the value last changed in
 | `anthropic_latest_opus_model_id` | claude-opus-5-5 | [platform.claude.com](https://platform.claude.com/docs/en/about-claude/models/overview) | 2026-12-10 |
 | `openai_flagship_model` | GPT-6.2 Astra | [platform.openai.com](https://platform.openai.com/docs/models) | 2026-12-10 |
 
-Updated 2026-12-10.
+Updated 2026-12-11.
 <!-- facts:end -->
 
 ## Use it
