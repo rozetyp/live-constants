@@ -6,6 +6,8 @@ A live constant is a value your code depends on that someone else changes: a tax
 
 This repo is a public catalog of ready-made ones, as JSON, refreshed daily: 401(k) and IRS limits, minimum wages, VAT and interest rates, the latest Python, Go and Rust versions, the current Node.js LTS, and the current Anthropic and OpenAI models. To make your own, see [Any page, any value](#any-page-any-value).
 
+Read them as web pages, grouped by topic, at [grounder.dev/constants](https://grounder.dev/constants).
+
 ## One sentence, one value
 
 You write:
