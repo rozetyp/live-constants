@@ -88,7 +88,7 @@ Every value links to its source. `Changed` is the date the value last changed in
 | `go_latest_version` | 1.27.5 | [go.dev](https://go.dev/dl/) | 2026-12-10 |
 | `rust_latest_version` | 1.100.1 | [doc.rust-lang.org](https://doc.rust-lang.org/stable/releases.html) | 2026-12-10 |
 | `postgresql_latest_version` | 19.0 | [postgresql.org](https://www.postgresql.org/) | 2026-12-10 |
-| `kubernetes_latest_version` | 1.37.4 | [kubernetes.io](https://kubernetes.io/releases/) | 2026-12-10 |
+| `kubernetes_latest_version` | 1.38.0 | [kubernetes.io](https://kubernetes.io/releases/) | 2026-12-18 |
 | `ubuntu_latest_lts` | 26.04.1 | [ubuntu.com](https://ubuntu.com/download/server) | 2026-12-10 |
 
 ### AI models
@@ -98,7 +98,7 @@ Every value links to its source. `Changed` is the date the value last changed in
 | `anthropic_latest_opus_model_id` | claude-opus-5-5 | [platform.claude.com](https://platform.claude.com/docs/en/about-claude/models/overview) | 2026-12-10 |
 | `openai_flagship_model` | GPT-6.3 Astra | [platform.openai.com](https://platform.openai.com/docs/models) | 2026-12-13 |
 
-Updated 2026-12-17.
+Updated 2026-12-18.
 <!-- facts:end -->
 
 ## Use it
