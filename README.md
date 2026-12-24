@@ -69,7 +69,7 @@ Every value links to its source. `Changed` is the date the value last changed in
 | Fact | Value | Source | Changed |
 |---|---|---|---|
 | `us_fed_funds_target_upper` | 4.25% | [federalreserve.gov](https://www.federalreserve.gov/monetarypolicy/openmarket.htm) | 2026-12-10 |
-| `ecb_deposit_facility_rate` | 2.5% | [ecb.europa.eu](https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html) | 2026-12-10 |
+| `ecb_deposit_facility_rate` | 2.75% | [ecb.europa.eu](https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html) | 2026-12-24 |
 | `uk_bank_rate` | 4% | [bankofengland.co.uk](https://www.bankofengland.co.uk/monetary-policy/the-interest-rate-bank-rate) | 2026-12-10 |
 | `us_cpi_12_month_change` | 3.7% | [bls.gov](https://www.bls.gov/cpi/) | 2026-12-10 |
 
@@ -98,7 +98,7 @@ Every value links to its source. `Changed` is the date the value last changed in
 | `anthropic_latest_opus_model_id` | claude-opus-5-6 | [platform.claude.com](https://platform.claude.com/docs/en/about-claude/models/overview) | 2026-12-23 |
 | `openai_flagship_model` | GPT-6.3 Astra | [platform.openai.com](https://platform.openai.com/docs/models) | 2026-12-13 |
 
-Updated 2026-12-23.
+Updated 2026-12-24.
 <!-- facts:end -->
 
 ## Use it
