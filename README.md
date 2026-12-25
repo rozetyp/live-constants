@@ -90,7 +90,7 @@ Every value links to its source. `Changed` is the date the value last changed in
 | `python_latest_version` | 3.15.3 | [python.org](https://www.python.org/downloads/) | 2026-12-10 |
 | `nodejs_lts_version` | v26.15.1 | [nodejs.org](https://nodejs.org/en) | 2026-12-19 |
 | `go_latest_version` | 1.27.5 | [go.dev](https://go.dev/dl/) | 2026-12-10 |
-| `rust_latest_version` | 1.100.1 | [doc.rust-lang.org](https://doc.rust-lang.org/stable/releases.html) | 2026-12-10 |
+| `rust_latest_version` | 1.101.0 | [doc.rust-lang.org](https://doc.rust-lang.org/stable/releases.html) | 2026-12-25 |
 | `postgresql_latest_version` | 19.0 | [postgresql.org](https://www.postgresql.org/) | 2026-12-10 |
 | `kubernetes_latest_version` | 1.38.0 | [kubernetes.io](https://kubernetes.io/releases/) | 2026-12-18 |
 | `ubuntu_latest_lts` | 26.04.1 | [ubuntu.com](https://ubuntu.com/download/server) | 2026-12-10 |
@@ -101,6 +101,32 @@ Every value links to its source. `Changed` is the date the value last changed in
 |---|---|---|---|
 | `anthropic_latest_opus_model_id` | claude-opus-5-6 | [platform.claude.com](https://platform.claude.com/docs/en/about-claude/models/overview) | 2026-12-23 |
 | `openai_flagship_model` | GPT-6.3 Astra | [platform.openai.com](https://platform.openai.com/docs/models) | 2026-12-13 |
+
+### What free plans do when nobody uses them
+
+| Fact | Value | Source | Changed |
+|---|---|---|---|
+| `neon_free_sleep_minutes` | 5 minutes | [neon.com](https://neon.com/docs/introduction/scale-to-zero) | 2026-12-25 |
+| `render_free_web_sleep_minutes` | 15 minutes | [render.com](https://render.com/docs/free) | 2026-12-25 |
+| `render_free_postgres_expiry_days` | 30 days | [render.com](https://render.com/docs/free) | 2026-12-25 |
+| `render_free_postgres_grace_days` | 14 days | [render.com](https://render.com/docs/free) | 2026-12-25 |
+| `codespaces_idle_stop_minutes` | 30 minutes | [docs.github.com](https://docs.github.com/en/codespaces/about-codespaces/understanding-the-codespace-lifecycle) | 2026-12-25 |
+| `codespaces_delete_days` | 30 days | [docs.github.com](https://docs.github.com/en/codespaces/setting-your-user-preferences/configuring-automatic-deletion-of-your-codespaces) | 2026-12-25 |
+| `streamlit_sleep_hours` | 12 hours | [docs.streamlit.io](https://docs.streamlit.io/deploy/streamlit-community-cloud/manage-your-app) | 2026-12-25 |
+| `supabase_free_pause_days` | 7 days | [supabase.com](https://supabase.com/docs/guides/platform/free-project-pausing) | 2026-12-25 |
+| `zilliz_free_suspend_days` | 7 days | [docs.zilliz.com](https://docs.zilliz.com/docs/free-and-serverless-clusters) | 2026-12-25 |
+| `qdrant_free_suspend_weeks` | 1 week | [qdrant.tech](https://qdrant.tech/documentation/cloud/create-cluster/) | 2026-12-25 |
+| `qdrant_free_delete_weeks` | 4 weeks | [qdrant.tech](https://qdrant.tech/documentation/cloud/create-cluster/) | 2026-12-25 |
+| `weaviate_free_suspend_days` | 7 days | [docs.weaviate.io](https://docs.weaviate.io/cloud/manage-clusters/create) | 2026-12-25 |
+| `weaviate_free_delete_days` | 30 days | [docs.weaviate.io](https://docs.weaviate.io/cloud/manage-clusters/create) | 2026-12-25 |
+| `redis_cloud_free_delete_days` | 14 days | [support.redislabs.com](https://support.redislabs.com/hc/en-us/articles/34131767970450-Preventing-Database-Deletion-Due-to-Inactivity-in-Redis-Cloud) | 2026-12-25 |
+| `upstash_free_delete_days` | 30 days | [upstash.com](https://upstash.com/docs/redis/help/faq) | 2026-12-25 |
+| `mongodb_atlas_free_pause_days` | 30 days | [mongodb.com](https://www.mongodb.com/docs/atlas/pause-terminate-cluster/) | 2026-12-25 |
+| `pythonanywhere_free_web_app_expiry_months` | 1 month | [help.pythonanywhere.com](https://help.pythonanywhere.com/pages/FreeAccountsFeatures/) | 2026-12-25 |
+| `github_scheduled_workflow_disable_days` | 60 days | [docs.github.com](https://docs.github.com/en/actions/how-tos/manage-workflow-runs/disable-and-enable-workflows) | 2026-12-25 |
+| `dropbox_basic_inactive_months` | 12 months | [dropbox.com](https://www.dropbox.com/terms) | 2026-12-25 |
+| `google_account_inactive_years` | 2 years | [support.google.com](https://support.google.com/accounts/answer/12418290) | 2026-12-25 |
+| `oracle_always_free_idle_days` | 7 days | [docs.oracle.com](https://docs.oracle.com/en-us/iaas/Content/FreeTier/freetier_topic-Always_Free_Resources.htm) | 2026-12-25 |
 
 Updated 2026-12-25.
 <!-- facts:end -->

@@ -2,6 +2,10 @@
 
 Every value that changed, newest first. Tracking began on 2026-12-10 with the values in facts.json.
 
+## 2026-12-25
+
+- `rust_latest_version`: 1.100.1 → 1.101.0 ([source](https://doc.rust-lang.org/stable/releases.html))
+
 ## 2026-12-24
 
 - `ecb_deposit_facility_rate`: 2.5 → 2.75 ([source](https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html))
