@@ -8,7 +8,7 @@ This repo is a public catalog of ready-made ones, as JSON, refreshed daily: 401(
 
 Read them as web pages, grouped by topic, at [grounder.dev/constants](https://grounder.dev/constants). One page is built on them: [what happens to your free project when you stop using it](https://grounder.dev/free-plans).
 
-Until December 2026 these were called Live Constants. Every fact keeps its name.
+Until December 2026 this repo was called `live-constants`. Old links lead here, and every fact keeps its name.
 
 ## One sentence, one value
 
@@ -133,17 +133,17 @@ Updated 2026-12-25.
 
 ## Use it
 
-**From this repo, no key.** [`facts.json`](https://raw.githubusercontent.com/rozetyp/live-constants/main/facts.json) is rebuilt every day:
+**From this repo, no key.** [`facts.json`](https://raw.githubusercontent.com/rozetyp/grounded-variables/main/facts.json) is rebuilt every day:
 
 ```bash
-curl -s https://raw.githubusercontent.com/rozetyp/live-constants/main/facts.json | jq '.facts.us_401k_elective_deferral_limit.value'
+curl -s https://raw.githubusercontent.com/rozetyp/grounded-variables/main/facts.json | jq '.facts.us_401k_elective_deferral_limit.value'
 # 24500
 ```
 
 ```python
 import json, urllib.request
 facts = json.load(urllib.request.urlopen(
-    "https://raw.githubusercontent.com/rozetyp/live-constants/main/facts.json"))["facts"]
+    "https://raw.githubusercontent.com/rozetyp/grounded-variables/main/facts.json"))["facts"]
 limit = facts["us_401k_elective_deferral_limit"]["value"]   # 24500
 ```
 
