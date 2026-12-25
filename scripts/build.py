@@ -11,12 +11,14 @@ API = os.environ.get("GROUNDER_API", "https://grounder.dev")
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 AREAS = {"us-tax-payroll": "US tax, payroll and benefits", "uk-eu-tax": "UK and EU tax and wages",
          "rates-inflation": "Central bank rates and inflation", "travel-government-fees": "Postage and fees",
-         "software-versions": "Software versions", "ai-models": "AI models"}
+         "software-versions": "Software versions", "ai-models": "AI models",
+         "free-plans": "What free plans do when nobody uses them"}
+WORDS = ("zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", "eleven", "twelve")
 
 
 def live():
     req = urllib.request.Request(API + "/v1/variables", headers={
-        "Authorization": "Bearer " + os.environ["GROUNDER_API_KEY"], "User-Agent": "live-constants/1.0"})
+        "Authorization": "Bearer " + os.environ["GROUNDER_API_KEY"], "User-Agent": "grounded-variables/1.0"})
     for attempt in range(3):                    # a network blip should not fail the day's run
         try:
             with urllib.request.urlopen(req, timeout=60) as r:
@@ -37,6 +39,10 @@ def supported(value, quote):
     if isinstance(value, bool):
         return True
     if isinstance(value, (int, float)):
+        if float(value).is_integer() and abs(value) < 100:   # a small number must stand alone: 1 is not in "2026-01-15"
+            n = int(value)
+            word = rf"|\b{WORDS[n]}\b" if 0 <= n < len(WORDS) else ""
+            return bool(re.search(rf"(?<![\d.,-]){n}(?:\.0+)?(?![\d]|[.,]\d){word}", quote.lower()))
         forms = {f"{value:g}", f"{value:.2f}", f"{value:.1f}", str(int(value)) if float(value).is_integer() else ""}
         if 0 < value < 1:
             forms.add(f"{value * 100:g}")            # 0.76 stated as "76 cents"
@@ -70,6 +76,8 @@ def fmt(f):
         return s + (" / " + u[8:] if u.startswith("GBP per") else "")
     if u == "percent":
         return f"{v:g}%"
+    if v == 1 and u in ("minutes", "hours", "days", "weeks", "months", "years"):
+        u = u[:-1]
     return f"{v}" + (f" {u}" if u else "")
 
 

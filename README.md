@@ -1,12 +1,14 @@
-# Live constants
+# Grounded Variables
 
 **Values your code depends on, each defined by one sentence and kept current from the page that states it.**
 
-A live constant is a value your code depends on that someone else changes: a tax limit, a minimum wage, a VAT rate, the latest Python version, a vendor's newest model. You define it by what it means, not by where it sits on a page. [Grounder](https://grounder.dev/variables) finds the page that states it, works out which value your sentence means, and keeps it current, with the line from the page as proof.
+A Grounded Variable is a value your code depends on that someone else changes: a tax limit, a VAT rate, the latest Python version, a vendor's newest model, how long a free plan keeps an unused database. You define it by what it means, not by where it sits on a page. [Grounder](https://grounder.dev/variables) finds the page that states it, works out which value your sentence means, and keeps it current, with the line from the page as proof.
 
-This repo is a public catalog of ready-made ones, as JSON, refreshed daily: 401(k) and IRS limits, minimum wages, VAT and interest rates, the latest Python, Go and Rust versions, the current Node.js LTS, and the current Anthropic and OpenAI models. To make your own, see [Any page, any value](#any-page-any-value).
+This repo is a public catalog of ready-made ones, as JSON, refreshed daily: 401(k) and IRS limits, minimum wages, VAT and interest rates, the latest Python, Go and Rust versions, the current Node.js LTS, the current Anthropic and OpenAI models, and when 17 free plans pause or delete an unused project. To make your own, see [Any page, any value](#any-page-any-value).
 
-Read them as web pages, grouped by topic, at [grounder.dev/constants](https://grounder.dev/constants).
+Read them as web pages, grouped by topic, at [grounder.dev/constants](https://grounder.dev/constants). One page is built on them: [what happens to your free project when you stop using it](https://grounder.dev/free-plans).
+
+Until December 2026 these were called Live Constants. Every fact keeps its name.
 
 ## One sentence, one value
 
@@ -29,13 +31,15 @@ When a new limit takes effect, the value follows it. The name and the sentence s
 - **Hardcode it** and it is right the day you type it and wrong on a day nobody tells you about: a `MAX_401K = 23000` in a payroll script, a `VAT = 0.19` in a checkout, a `model="..."` that was the newest when you wrote it.
 - **Scrape it** and you get whatever sits at a position on a page. A redesign breaks the scraper, and it can't tell this year's limit from next year's announced one, or the base limit from the catch-up limit printed next to it.
 - **Ask a chatbot** and you can get two answers if you ask twice, and both may be from its training year.
-- **Make it a live constant** and it answers the sentence: one value for every reader, found by what it means rather than where it sits, so a redesign that still states the value doesn't break it.
+- **Make it a Grounded Variable** and it answers the sentence: one value for every reader, so a redesign that still states the value doesn't break it.
 
 ## Any page, any value
 
-A live constant can be a number, a version, a name, a date or a yes/no, from any page Grounder can read: a competitor's plan price, a vendor's free-tier limit, whether a product is in stock, a company's current CEO. If you don't know the page, describe the value and Grounder finds where it's stated.
+A Grounded Variable can be a number, a version, a name, a date, a yes/no or a short sentence, from any page Grounder can read: a competitor's plan price, a vendor's free-tier limit, whether a product is in stock, a company's current CEO. Give the page that states it when you know it. If you don't, describe the value and Grounder looks for the page.
 
-This catalog takes each fact from its official source because the catalog is a public reference. To keep your own, [declare them on Grounder](https://grounder.dev/variables): private on any plan, or public on a paid one. In Grounder's API a live constant is called a variable: `/v1/variables`, `/v/{name}` and the MCP tool `get_variable`.
+How often that works, in our own test of December 2026: with the page given, 29 of 29 numbers were right, and 16 of 20 sentences were answered, none of them wrong. When Grounder had to find the page, 25 of 30 numbers and 19 of 35 sentences started without help; one of those numbers was wrong, and some of the sentences were only partly right. [Details](https://grounder.dev/variables/docs#reliability).
+
+This catalog takes each fact from its official source because the catalog is a public reference. To keep your own, [declare them on Grounder](https://grounder.dev/variables/docs#declare): private on any plan, or public on a paid one. In the API they are plain variables: `/v1/variables`, `/v/{name}` and the MCP tool `get_variable`.
 
 ## The catalog
 
@@ -119,7 +123,7 @@ limit = facts["us_401k_elective_deferral_limit"]["value"]   # 24500
 
 Besides `value` and `unit`, each fact carries its catalog `area`, its defining sentence (`question`), its `source` page and `quote`, when it was last read (`checked_at`) and last changed (`changed_at`), and `rechecking`, which is true when the latest read was held back and the last confirmed value is shown instead.
 
-**Live, one value at a time.** Every fact here is a public [Grounder live constant](https://grounder.dev/variables), readable with any [free key](https://grounder.dev/#start). A read returns the bare value, and the `X-Variable-Safe: true|false` header tells you whether it is safe to use right now:
+**Live, one value at a time.** Every fact here is a public [Grounded Variable](https://grounder.dev/variables), readable with any [free key](https://grounder.dev/#start). A read returns the bare value, and the `X-Variable-Safe: true|false` header tells you whether it is safe to use right now:
 
 ```bash
 curl -H "Authorization: Bearer $GROUNDER_API_KEY" https://grounder.dev/v/uk_national_living_wage
@@ -134,7 +138,7 @@ curl -H "Authorization: Bearer $GROUNDER_API_KEY" https://grounder.dev/v/uk_nati
 - Each value is the one in effect that day, not one only announced for later.
 - A number, version or name is published only when its quote, taken from the fact's own source page, contains it.
 - A value that Grounder marks unsafe, that its quote doesn't contain, or that comes from another site is not published. The last confirmed value stays and the fact is marked `rechecking`.
-- A person checks every new fact's first value against its source before it is published.
+- Every new fact's first value is checked against its source before it is published.
 - Every value change is a commit, a line in [CHANGELOG.md](CHANGELOG.md) and a public review issue.
 
 ## Request a fact
@@ -144,7 +148,7 @@ curl -H "Authorization: Bearer $GROUNDER_API_KEY" https://grounder.dev/v/uk_nati
 ## Limits
 
 - Values are read from the linked pages, not reviewed by a tax or legal professional. Nothing here is advice. If a value disagrees with its source, the source is right, and please open an issue.
-- `facts.json` is rebuilt once a day and Grounder re-reads each catalog source once a day, so a value can be up to two days behind its page. Constants you declare yourself can be checked more often.
+- `facts.json` is rebuilt once a day and Grounder re-reads each catalog source once a day, so a value can be up to two days behind its page. Variables you declare yourself can be checked more often.
 
 ## License
 

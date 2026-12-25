@@ -14,7 +14,7 @@ def call(method, path, body=None):
                                  data=json.dumps(body).encode() if body is not None else None,
                                  headers={"Authorization": "Bearer " + os.environ["GROUNDER_API_KEY"],
                                           "Content-Type": "application/json",
-                                          "User-Agent": "live-constants/1.0"})
+                                          "User-Agent": "grounded-variables/1.0"})
     for attempt in range(3):                    # a network blip should not fail the run
         try:
             with urllib.request.urlopen(req, timeout=60) as r:

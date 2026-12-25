@@ -209,5 +209,175 @@
       "pin": "https://platform.openai.com/docs/models",
       "verified": "GPT-6.2 Astra"
     }
+  ],
+  "free-plans": [
+    {
+      "name": "neon_free_sleep_minutes",
+      "type": "number",
+      "unit": "minutes",
+      "question": "After how many minutes of inactivity does the compute of a Neon Free plan project scale to zero?",
+      "pin": "https://neon.com/docs/introduction/scale-to-zero",
+      "verified": 5
+    },
+    {
+      "name": "render_free_web_sleep_minutes",
+      "type": "number",
+      "unit": "minutes",
+      "question": "After how many minutes without inbound traffic does a free Render web service spin down?",
+      "pin": "https://render.com/docs/free",
+      "verified": 15
+    },
+    {
+      "name": "render_free_postgres_expiry_days",
+      "type": "number",
+      "unit": "days",
+      "question": "How many days after creation does a free Render Postgres database expire?",
+      "pin": "https://render.com/docs/free",
+      "verified": 30
+    },
+    {
+      "name": "render_free_postgres_grace_days",
+      "type": "number",
+      "unit": "days",
+      "question": "How many days after it expires is a free Render Postgres database deleted?",
+      "pin": "https://render.com/docs/free",
+      "verified": 14
+    },
+    {
+      "name": "codespaces_idle_stop_minutes",
+      "type": "number",
+      "unit": "minutes",
+      "question": "After how many minutes of inactivity does a GitHub codespace stop by default?",
+      "pin": "https://docs.github.com/en/codespaces/about-codespaces/understanding-the-codespace-lifecycle",
+      "verified": 30
+    },
+    {
+      "name": "codespaces_delete_days",
+      "type": "number",
+      "unit": "days",
+      "question": "After how many days of inactivity is a stopped GitHub codespace deleted by default?",
+      "pin": "https://docs.github.com/en/codespaces/setting-your-user-preferences/configuring-automatic-deletion-of-your-codespaces",
+      "verified": 30
+    },
+    {
+      "name": "streamlit_sleep_hours",
+      "type": "number",
+      "unit": "hours",
+      "question": "After how many hours without traffic does a Streamlit Community Cloud app go to sleep?",
+      "pin": "https://docs.streamlit.io/deploy/streamlit-community-cloud/manage-your-app",
+      "verified": 12
+    },
+    {
+      "name": "supabase_free_pause_days",
+      "type": "number",
+      "unit": "days",
+      "question": "After how many days of low activity is a free Supabase project paused?",
+      "pin": "https://supabase.com/docs/guides/platform/free-project-pausing",
+      "verified": 7
+    },
+    {
+      "name": "zilliz_free_suspend_days",
+      "type": "number",
+      "unit": "days",
+      "question": "After how many consecutive days of inactivity is a free Zilliz Cloud cluster suspended?",
+      "pin": "https://docs.zilliz.com/docs/free-and-serverless-clusters",
+      "verified": 7
+    },
+    {
+      "name": "qdrant_free_suspend_weeks",
+      "type": "number",
+      "unit": "weeks",
+      "question": "After how many weeks without use is a free Qdrant Cloud cluster suspended?",
+      "pin": "https://qdrant.tech/documentation/cloud/create-cluster/",
+      "verified": 1
+    },
+    {
+      "name": "qdrant_free_delete_weeks",
+      "type": "number",
+      "unit": "weeks",
+      "question": "After how many weeks of inactivity is a free Qdrant Cloud cluster deleted?",
+      "pin": "https://qdrant.tech/documentation/cloud/create-cluster/",
+      "verified": 4
+    },
+    {
+      "name": "weaviate_free_suspend_days",
+      "type": "number",
+      "unit": "days",
+      "question": "After how many days of inactivity is a free Weaviate Cloud database suspended?",
+      "pin": "https://docs.weaviate.io/cloud/manage-clusters/create",
+      "verified": 7
+    },
+    {
+      "name": "weaviate_free_delete_days",
+      "type": "number",
+      "unit": "days",
+      "question": "After how many days of total inactivity is a free Weaviate Cloud database permanently deleted?",
+      "pin": "https://docs.weaviate.io/cloud/manage-clusters/create",
+      "verified": 30
+    },
+    {
+      "name": "redis_cloud_free_delete_days",
+      "type": "number",
+      "unit": "days",
+      "question": "After how many days without use is a free Redis Cloud database deleted?",
+      "pin": "https://support.redislabs.com/hc/en-us/articles/34131767970450-Preventing-Database-Deletion-Due-to-Inactivity-in-Redis-Cloud",
+      "verified": 14
+    },
+    {
+      "name": "upstash_free_delete_days",
+      "type": "number",
+      "unit": "days",
+      "question": "After how many days of inactivity is a free Upstash Redis database deleted?",
+      "pin": "https://upstash.com/docs/redis/help/faq",
+      "verified": 30
+    },
+    {
+      "name": "mongodb_atlas_free_pause_days",
+      "type": "number",
+      "unit": "days",
+      "question": "After how many days without activity does MongoDB Atlas pause a free cluster?",
+      "pin": "https://www.mongodb.com/docs/atlas/pause-terminate-cluster/",
+      "verified": 30
+    },
+    {
+      "name": "pythonanywhere_free_web_app_expiry_months",
+      "type": "number",
+      "unit": "months",
+      "question": "After how many months does a web app on a new free PythonAnywhere account expire if it is not renewed?",
+      "pin": "https://help.pythonanywhere.com/pages/FreeAccountsFeatures/",
+      "verified": 1
+    },
+    {
+      "name": "github_scheduled_workflow_disable_days",
+      "type": "number",
+      "unit": "days",
+      "question": "After how many days without repository activity does GitHub disable scheduled workflows in a public repository?",
+      "pin": "https://docs.github.com/en/actions/how-tos/manage-workflow-runs/disable-and-enable-workflows",
+      "verified": 60
+    },
+    {
+      "name": "dropbox_basic_inactive_months",
+      "type": "number",
+      "unit": "months",
+      "question": "Under the Dropbox Terms of Service in effect today, after how many consecutive months without access can Dropbox close an account that has no paid plan?",
+      "pin": "https://www.dropbox.com/terms",
+      "verified": 12
+    },
+    {
+      "name": "google_account_inactive_years",
+      "type": "number",
+      "unit": "years",
+      "question": "After how many years without use can a personal Google Account be deleted?",
+      "pin": "https://support.google.com/accounts/answer/12418290",
+      "verified": 2
+    },
+    {
+      "name": "oracle_always_free_idle_days",
+      "type": "number",
+      "unit": "days",
+      "question": "Over how many days must an Oracle Cloud Always Free compute instance be idle before it can be reclaimed?",
+      "pin": "https://docs.oracle.com/en-us/iaas/Content/FreeTier/freetier_topic-Always_Free_Resources.htm",
+      "verified": 7
+    }
   ]
 }
