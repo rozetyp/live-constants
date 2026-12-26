@@ -128,7 +128,7 @@ Every value links to its source. `Changed` is the date the value last changed in
 | `google_account_inactive_years` | 2 years | [support.google.com](https://support.google.com/accounts/answer/12418290) | 2026-12-25 |
 | `oracle_always_free_idle_days` | 7 days | [docs.oracle.com](https://docs.oracle.com/en-us/iaas/Content/FreeTier/freetier_topic-Always_Free_Resources.htm) | 2026-12-25 |
 
-Updated 2026-12-25.
+Updated 2026-12-26.
 <!-- facts:end -->
 
 ## Use it
